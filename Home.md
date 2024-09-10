@@ -4,6 +4,6 @@ The current supported use cases are:
 
 [3D instance label nrrd volume cubes to midline volumes to .obj meshes](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/3D-Volumetric-Instances-to-Mesh-steps)
 
-Cross cube 3D instance label alignment & label cleanup
+[Cross cube 3D instance label alignment & label cleanup](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/Cross-cube-3D-Instance-Label-Alignment)
 
 Soon: Cross cube .obj merging
