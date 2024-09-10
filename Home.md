@@ -2,7 +2,7 @@ Welcome to the Volumetric_Instance_to_Mesh wiki!
 
 The current supported use cases are:
 
-3D instance label nrrd volume cubes to midline volumes to .obj meshes 
+[3D instance label nrrd volume cubes to midline volumes to .obj meshes](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/3D-Volumetric-Instances-to-Mesh-steps)
 
 Cross cube 3D instance label alignment & label cleanup
 
