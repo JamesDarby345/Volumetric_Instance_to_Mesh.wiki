@@ -1,3 +1,7 @@
+## Purpose
+
+This code converts volumetrically labelled cubes into .obj files for flattening and rendering. The process involves taking an instance label, reducing it to a midline label (a 1 voxel thick representation), and then using that label to create an .obj file. The code also aims to maintain/create the manifold and non-intersecting mesh properties required for the autosegmentation grand prize from the volumetric instance labels.
+
 ## Steps
 
 0. Change the paths in the scripts to point to the 3d volumetric instance nrrd file folder, the expected name is zyx_mask.nrrd as on the download server, within the zyx folder names. <br> Ex: 02000_02000_02000/02000_02000_02000_mask.nrrd
