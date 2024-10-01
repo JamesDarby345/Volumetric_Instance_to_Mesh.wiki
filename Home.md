@@ -2,10 +2,10 @@ Welcome to the Volumetric_Instance_to_Mesh wiki!
 
 The current supported use cases are:
 
-[3D instance label nrrd volume cubes to midline volumes to .obj meshes](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/3D-Volumetric-Instances-to-Mesh-steps)
+August: [3D instance label nrrd volume cubes to midline volumes to .obj meshes](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/3D-Volumetric-Instances-to-Mesh-steps)
 
-New: [Cross cube 3D instance label alignment & label cleanup](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/Cross-cube-3D-Instance-Label-Alignment)
+September: [Cross cube 3D instance label alignment & label cleanup](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/Cross-cube-3D-Instance-Label-Alignment)
 
-New: [Aligned Labels to cross cube Point Clouds](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/Aligned-Instance-Volume-Labels-to-Point-Clouds)
+September: [Aligned Labels to cross cube Point Clouds](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/Aligned-Instance-Volume-Labels-to-Point-Clouds)
 
 Soon: Cross cube .obj merging
