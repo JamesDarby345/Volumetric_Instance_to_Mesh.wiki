@@ -24,6 +24,8 @@ File: fb_avg_3d_instance_to_midline_volume.py
 
 **Update:** Masking voxels that left the original label and relying on delauney_2d triangulation to fill holes results in this method being the fastest and produces the best results. Consider the other two deprecated. This approach also reduces the chances of mesh collision even further.
 
+**Update 2:** Added a morph command line parameter, which defines a radius for morphological closing, this adds time to the computation but results in better, and denser midline volumes. Also changes to the parralelisation resulted in the code going from 3:36 to do 61 cubes to 0:39 on a M2 macbook pro without morphology. 
+
 Fastest midline calculation method.<br>
 Front and back of the instance volume are averaged to create a midline volume.<br>
 PCA components are used to determine the orientation of the structure.<br>
