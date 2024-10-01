@@ -6,4 +6,6 @@ The current supported use cases are:
 
 [Cross cube 3D instance label alignment & label cleanup](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/Cross-cube-3D-Instance-Label-Alignment)
 
+[Aligned Labels to cross cube Point Clouds](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/Aligned-Instance-Volume-Labels-to-Point-Clouds)
+
 Soon: Cross cube .obj merging
