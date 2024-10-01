@@ -45,6 +45,15 @@ Still leads to some rougher label connections than the graph approach, but is mo
 <img width="700" alt="Screenshot 2024-08-31 at 2 39 40 PM" src="https://github.com/user-attachments/assets/2989888f-b31c-40e0-8a21-77da1b21e08d"><br>
 Note how the mesh is averaging into empty space, outside the sheet
 
+**New: Morphology Impact:** Resulting midline volume without morphology on 'patchy' label: <br>
+<img width="576" alt="Screenshot 2024-09-30 at 10 36 47 AM" src="https://github.com/user-attachments/assets/d8fe2de8-47cc-4b05-be25-0960f4563fe8"><br>
+
+Resulting midline volume with appropriate morphology value: <br>
+<img width="576" alt="Screenshot 2024-09-30 at 10 37 04 AM" src="https://github.com/user-attachments/assets/5074ad9d-970e-469d-8515-72fc38e501b8"><br> This should allow for more uniform point cloud extraction and higher quality resulting meshes
+
+
+
+
 ### Graph cut
 File: graph_cut_3d_instance_to_midline_volume.py 
 
