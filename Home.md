@@ -8,4 +8,6 @@ September: [Cross cube 3D instance label alignment & label cleanup](https://gith
 
 September: [Aligned Labels to cross cube Point Clouds](https://github.com/JamesDarby345/Volumetric_Instance_to_Mesh/wiki/Aligned-Instance-Volume-Labels-to-Point-Clouds)
 
+October: [Isomap manifold non-self-intersecting surface meshes in high curvature regions]
+
 Soon: Cross cube .obj merging
